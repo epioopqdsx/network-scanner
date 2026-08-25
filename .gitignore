@@ -1,0 +1,33 @@
+# Reportes generados
+reports/
+*.json
+*.log
+
+# Archivos temporales de Python
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# Archivos de editor
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Configuración personal
+config.ini
+credentials.txt
+*.key
+*.pem
+
+# Entornos virtuales
+venv/
+env/
+ENV/
+.env
+
+# Archivos de backup
+*.bak
+*.old
+*.orig
